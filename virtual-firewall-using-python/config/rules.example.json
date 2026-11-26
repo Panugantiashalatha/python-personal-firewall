@@ -1,0 +1,5 @@
+{
+  "block_ips": ["192.168.1.7"],
+  "block_ports": [80],
+  "block_protocols": ["ICMP"]
+}
